@@ -6,7 +6,7 @@ Cadence is a rehearsal teleprompter for founders, creators, and speakers. It hol
 
 Built for the [Presage SmartSpectra SDK Challenge](https://dev.to/challenges/presage-2026-11-04). The app runs in a phone or desktop browser; a Linux server runs the native SmartSpectra SDK. A PC is not needed to use the hosted app.
 
-[Open the public studio](https://walks-proposals-butter-moscow.trycloudflare.com/) · [Consent and data handling](docs/PRIVACY.md) · [Demo guide](docs/DEMO.md) · [Submission preparation](docs/SUBMISSION.md)
+[Open the public studio](https://walks-proposals-butter-moscow.trycloudflare.com/) · [Consent and data handling](docs/PRIVACY.md) · [Demo guide](docs/DEMO.md)
 
 ![Cadence studio preview](public/demo/studio.png)
 
@@ -56,7 +56,7 @@ For a service with a read-only home directory, use a writable `CADENCE_CACHE_DIR
 4. Read and accept camera processing, then grant the browser's camera permission. Keep the phone still, with a well-lit face and upper chest visible, for the quiet calibration.
 5. Press play when the baseline is ready. If only reliable pulse is available after the quiet window, **Continue with pulse only** is available; breathing-based markers then use generic phrase spacing instead of a measured breathing baseline.
 
-Do not paste a real key into source, a `VITE_` environment variable, screenshots, issue comments, or a submission post.
+Do not paste a real key into source, a `VITE_` environment variable, screenshots, issue comments, or a public post.
 
 ### Private hosted room
 
